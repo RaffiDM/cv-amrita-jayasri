@@ -24,6 +24,7 @@ export const Navbar = ({
     { name: 'About', href: '#about' },
     { name: 'Achievement', href: '#achievements' },
     { name: 'Services', href: '#services' },
+    { name: 'Gallery', href: '#gallery' },
     { name: 'Clients', href: '#clients' },
     { name: 'Contact', href: '#contact' },
   ];
