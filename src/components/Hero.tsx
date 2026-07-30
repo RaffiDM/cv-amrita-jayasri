@@ -1,5 +1,5 @@
 import { BlurFade } from "./animations/BlurFade";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, Download, MapPin } from "lucide-react";
 
 export const Hero = () => {
   return (
@@ -7,11 +7,8 @@ export const Hero = () => {
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center justify-between">
         <div className="flex-1 w-full lg:pr-8">
           <BlurFade delay={0.2} yOffset={10}>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-border bg-white/50 dark:bg-black/50 backdrop-blur-sm mb-8 text-sm font-medium">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
-              </span>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-white/50 dark:bg-black/50 backdrop-blur-sm mb-8 text-sm font-medium text-gray-700 dark:text-gray-300">
+              <MapPin size={16} className="text-emerald-500" />
               Established 2019 · Purwokerto
             </div>
           </BlurFade>
